@@ -1,10 +1,14 @@
 # Technika obrazowa - Zwiększanie rozdzielczości obrazów
 >  Założenia projektu:
-Opracowanie funkcjonalności powiększania rozdzielczości obrazu korzystając z dostępnych narzędzi wykorzystujących tehcniki głęobkiego uczenia się
+Opracowanie funkcjonalności powiększania rozdzielczości obrazu korzystając z dostępnych narzędzi wykorzystujących techniki głęobkiego uczenia się
+
+## Spis treści
+*[Technika Interpolacji](#Techniki Interpolacji)
+*[Techniki Głębokiego Uczenia](#Techniki Głębokiego Uczenia)
 
 ## Źródła
 
-• https://pyimagesearch.com/2024/04/29/unlocking-image-clarity-a-comprehensiveguide-to-super-resolution-techniques/,
+• https://pyimagesearch.com/2024/04/29/unlocking-image-clarity-a-comprehensiveguide-to-super-resolution-techniques/
 • https://pyimagesearch.com/2024/06/03/sharpen-your-vision-super-resolution-ofcctv-images-using-hugging-face-diffusers/
 
 ## Notatki
