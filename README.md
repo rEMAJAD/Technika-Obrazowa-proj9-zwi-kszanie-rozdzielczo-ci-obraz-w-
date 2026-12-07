@@ -1,16 +1,19 @@
 # Technika obrazowa - Zwiększanie rozdzielczości obrazów
 >  Założenia projektu:
-> 1. Opracowanie funkcjonalności powiększania rozdzielczości obrazu korzystając z dostępnych narzędzi wykorzystujących techniki głęobkiego uczenia się
-> 2. Porównanie technik głębokiego uczenia z klasycznymi technikami interpolacji
+> 1. Implementacja funkcjonalności powiększania rozdzielczości obrazów, przeprowadzenie testów i porównanie wyników
+> 2. Porównanie zwiększania rozdzielczości obrazów dla technik głębokiego uczenia i technik klasycznych
 
 ## Spis treści
 * [Techniki Interpolacji](#Techniki_Interpolacji)
   * [Wyniki pomiarów](#Wyniki_pomiarów)
-  * [Podsumowanie](##Podsumowanie)
+  * [Podsumowanie](#Podsumowanie)
 * [Techniki Głębokiego Uczenia](#Techniki_Głębokiego_Uczenia)
-  * [Wyniki pomiarów](#Wyniki pomiarów)
-  * [Podsumowanie dla Techniki Głębokiego Uczenia](#Podsumowanie  dla Techniki Głębokiego Uczenia)
-* [Podsumowanie](#Podsumowanie)
+  * [Wyniki pomiarów](#Wyniki_pomiarów)
+  * [Podsumowanie](#Podsumowanie)
+* [Porównanie wykorzystywanych metod klasycznych i maszynowych](#Porównanie_Technik)
+
+[Źródła](#Źródła)
+[Notatki](#Notatki)
 
 ## Techniki Interpolacji 
 W tej części projektu używając obrazów testowych zaimplementowaliśmy cztery klasyczne metody interpolacji:
@@ -125,6 +128,8 @@ Otrzymane wyniki wykorzystamy w dalszej części projektu do porównania klasycz
 ## Techniki Głębokiego Uczenia
 ## Wyniki pomiarów
 ## Podsumowanie
+
+##Porównanie wykorzystywanych metod klasycznych i maszynowych
 
 ## Źródła
 
