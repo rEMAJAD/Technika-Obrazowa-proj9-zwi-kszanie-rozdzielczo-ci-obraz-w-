@@ -5,13 +5,20 @@
 
 ## Spis treści
 * [Techniki Interpolacji](#Techniki_Interpolacji)
-  * [Wyniki pomiarów](##Wyniki pomiarów)
+  * [Wyniki pomiarów](#Wyniki pomiarów)
   * [Podsumowanie](##Podsumowanie)
 * [Techniki Głębokiego Uczenia](#Techniki Głębokiego Uczenia)
+  * [Wyniki pomiarów](#Wyniki pomiarów)
   * [Podsumowanie dla Techniki Głębokiego Uczenia](#Podsumowanie  dla Techniki Głębokiego Uczenia)
 * [Podsumowanie](#Podsumowanie)
 
 ## Techniki Interpolacji 
+W tej części projektu zaimplementowaliśmy cztery klasyczne metody interpolacji obrazów: 
+* Nearest Neighbor
+* Bilinear
+* Bicubic 
+* Lanczos
+
 <p align="center">
 <img src="irrelevant/high_astronaut_image.png" width="45%" />
 <img src="irrelevant/low_astronaut_image.png" width="45%" />
@@ -25,13 +32,18 @@
 <img src="irrelevant/lanczos_astronaur.png" width="45.9%" />
 <img src="irrelevant/o.o_astronaut.png" width="92%" />
 <img src="irrelevant/all_interpolation_astronaut.png" width="92%" />
+ Przetestowaliśmy je na siedmiu różnych obrazach dla:
+* współczynników skalowania:  ×2
 <img src="irrelevant/scaling2.png" width="92%" />
+* współczynników skalowania:  ×3
 <img src="irrelevant/sacaling3.png" width="92%" />
+ * współczynników skalowania: ×4
 <img src="irrelevant/scaling4.png" width="92%" />
+ * współczynników skalowania: ×8
 <img src="irrelevant/scaling8.png" width="92%" />
 </p>
 
-### Wyniki pomiarów
+## Wyniki pomiarów
 <p align="center">
 <img src="irrelevant/averageEPI.png" width="45%" />
 <img src="irrelevant/averagePSNR.png" width="45%" />
@@ -40,14 +52,14 @@
 <img src="irrelevant/final.png" width="90%" />
 </p>
 
-### Podsumowanie
+## Podsumowanie
 W tej części projektu zaimplementowaliśmy cztery klasyczne metody interpolacji obrazów: 
 * Nearest Neighbor
 * Bilinear, Bicubic oraz Lanczos. Przetestowaliśmy je na siedmiu różnych obrazach dla współczynników skalowania ×2, ×3, ×4 oraz ×8.
 
 ## Techniki Głębokiego Uczenia
-
-##Podsumowanie
+## Wyniki pomiarów
+## Podsumowanie
 
 ## Źródła
 
