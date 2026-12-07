@@ -72,14 +72,14 @@ Obraz wejściowy w wysokiej i niskiej rozdzielczości:
 
 ## Wyniki pomiarów
 <p align="center">
-<img src="irrelevant/averageEPI.png" width="45%" />
+<img src="irrelevant/AverageEPI.png" width="45%" />
 <img src="irrelevant/averagePSNR.png" width="45%" />
-<img src="irrelevant/averageSSIM.png" width="45%" />
-<img src="irrelevant/averageTime.png" width="45%" />
+<img src="irrelevant/AverageSSIM.png" width="45%" />
+<img src="irrelevant/AverageTime.png" width="45%" />
 <img src="irrelevant/final.png" width="90%" />
 </p>
  <div align="left>
-  
+ 
 <br>1. PSNR
 <br>Na podstawie otrzymanych wyników zauważyliśmy, że wraz ze wzrostem współczynnika skalowania wartość PSNR maleje dla wszystkich metod. Jest to spowodowane większą utratą informacji podczas zmniejszania rozdzielczości obrazu.
 
