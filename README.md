@@ -8,6 +8,7 @@ Opracowanie funkcjonalności powiększania rozdzielczości obrazu korzystając z
 
 ## Techniki Interpolacji
 ![image](images/astronaut.png)
+*Obraz wejściowy*
 
 ## Źródła
 
