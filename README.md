@@ -4,10 +4,14 @@
 > 2. Porównanie technik głębokiego uczenia z klasycznymi technikami interpolacji
 
 ## Spis treści
-*[Technika Interpolacji](#Techniki Interpolacji)
-*[Techniki Głębokiego Uczenia](#Techniki Głębokiego Uczenia)
+* [Techniki Interpolacji](#Techniki_Interpolacji)
+  * [Wyniki pomiarów](##Wyniki pomiarów)
+  * [Podsumowanie](##Podsumowanie)
+* [Techniki Głębokiego Uczenia](#Techniki Głębokiego Uczenia)
+  * [Podsumowanie dla Techniki Głębokiego Uczenia](#Podsumowanie  dla Techniki Głębokiego Uczenia)
+* [Podsumowanie](#Podsumowanie)
 
-## Techniki Interpolacji
+## Techniki Interpolacji 
 <p align="center">
 <img src="irrelevant/high_astronaut_image.png" width="45%" />
 <img src="irrelevant/low_astronaut_image.png" width="45%" />
@@ -21,12 +25,29 @@
 <img src="irrelevant/lanczos_astronaur.png" width="45.9%" />
 <img src="irrelevant/o.o_astronaut.png" width="92%" />
 <img src="irrelevant/all_interpolation_astronaut.png" width="92%" />
-<img src="irrelevant/o.o_astronaut.png" width="92%" />
 <img src="irrelevant/scaling2.png" width="92%" />
 <img src="irrelevant/sacaling3.png" width="92%" />
 <img src="irrelevant/scaling4.png" width="92%" />
 <img src="irrelevant/scaling8.png" width="92%" />
 </p>
+
+### Wyniki pomiarów
+<p align="center">
+<img src="irrelevant/averageEPI.png" width="45%" />
+<img src="irrelevant/averagePSNR.png" width="45%" />
+<img src="irrelevant/averageSSIM.png" width="45%" />
+<img src="irrelevant/averageTime.png" width="45%" />
+<img src="irrelevant/final.png" width="90%" />
+</p>
+
+### Podsumowanie
+W tej części projektu zaimplementowaliśmy cztery klasyczne metody interpolacji obrazów: 
+* Nearest Neighbor
+* Bilinear, Bicubic oraz Lanczos. Przetestowaliśmy je na siedmiu różnych obrazach dla współczynników skalowania ×2, ×3, ×4 oraz ×8.
+
+## Techniki Głębokiego Uczenia
+
+##Podsumowanie
 
 ## Źródła
 
