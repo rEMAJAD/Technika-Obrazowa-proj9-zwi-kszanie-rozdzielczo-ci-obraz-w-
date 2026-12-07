@@ -126,10 +126,14 @@ Zauważyliśmy również, że wraz ze wzrostem współczynnika skalowania żadna
 Otrzymane wyniki wykorzystamy w dalszej części projektu do porównania klasycznych metod interpolacji z metodami wykorzystującymi sieci neuronowe. Pozwoli nam to sprawdzić, czy zastosowanie uczenia głębokiego rzeczywiście poprawia jakość rekonstruowanych obrazów oraz czy uzyskana poprawa jest warta dodatkowego czasu przetwarzania.
 </div>
 ## Techniki Głębokiego Uczenia
+--->hihi
 ## Wyniki pomiarów
+--->haha
 ## Podsumowanie
+--->hehe
 
 ##Porównanie wykorzystywanych metod klasycznych i maszynowych
+--->not hihi
 
 ## Źródła
 
@@ -138,6 +142,7 @@ Otrzymane wyniki wykorzystamy w dalszej części projektu do porównania klasycz
 • https://pyimagesearch.com/2024/06/03/sharpen-your-vision-super-resolution-ofcctv-images-using-hugging-face-diffusers/
 
 ## Notatki
+--->not hehe
 
 Upscaling *docelowych* obrazów może trwać długo dlatego lepiej nie wrzucać więcej niż dwóch obrazu do folderu 'work_images', przynajmniej przy testowaniu.
 -nie powinien robić upscalingu, jeśli w folderze 'results_deep_thinking/upscaled_images' istnieje już taki obraz z wykorzystanym modelem z taką samą skalą ( tl;dr ma tą samą nazwę, co ten, który próbuje utworzyć)
