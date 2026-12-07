@@ -5,43 +5,67 @@
 
 ## Spis treści
 * [Techniki Interpolacji](#Techniki_Interpolacji)
-  * [Wyniki pomiarów](#Wyniki pomiarów)
+  * [Wyniki pomiarów](#Wyniki_pomiarów)
   * [Podsumowanie](##Podsumowanie)
-* [Techniki Głębokiego Uczenia](#Techniki Głębokiego Uczenia)
+* [Techniki Głębokiego Uczenia](#Techniki_Głębokiego_Uczenia)
   * [Wyniki pomiarów](#Wyniki pomiarów)
   * [Podsumowanie dla Techniki Głębokiego Uczenia](#Podsumowanie  dla Techniki Głębokiego Uczenia)
 * [Podsumowanie](#Podsumowanie)
 
 ## Techniki Interpolacji 
-W tej części projektu zaimplementowaliśmy cztery klasyczne metody interpolacji obrazów: 
-* Nearest Neighbor
-* Bilinear
-* Bicubic 
-* Lanczos
+W tej części projektu używając obrazów testowych zaimplementowaliśmy cztery klasyczne metody interpolacji:
+Nearest Neighbor, Bilinear, Bicubic, Lanczos.
 
-<p align="center">
+Obraz wejściowy w wysokiej i niskiej rozdzielczości:
+<div align="center">
 <img src="irrelevant/high_astronaut_image.png" width="45%" />
 <img src="irrelevant/low_astronaut_image.png" width="45%" />
+<div align="left">
+ <br> Interpolacja metodą najbliższego sąsiada: <br><br>
+</div>
 <img src="irrelevant/low_astronaut_image.png" width="45%" />
 <img src="irrelevant/nearest_neighbor.png" width="45.9%" />
+ <div align="left">
+ <br> Interpolacja dwuliniowa: <br><br>
+</div>
 <img src="irrelevant/low_astronaut_image.png" width="45%" />
 <img src="irrelevant/bilinear_interpolation.png" width="45.9%" />
+ <div align="left">
+ <br> Interpolacja bikubiczna:  <br><br>
+</div>
 <img src="irrelevant/low_astronaut_image.png" width="45%" />
 <img src="irrelevant/bicubic_astronaut.png" width="45.9%" />
+ <div align="left">
+ <br> Interpolacja metodą Lanczosa: <br><br>
+</div>
 <img src="irrelevant/low_astronaut_image.png" width="45%" />
 <img src="irrelevant/lanczos_astronaur.png" width="45.9%" />
+ <div align="left">
+ <br> Porównanie rezultatów zwiększania rozdzielczości dla wszystkich zaimplementowanych metod klasycznych interpolacji: <br><br>
+</div>
+ <img src="irrelevant/all_interpolation_astronaut.png" width="92%" />
+ <div align="left">
+ <br> Przybliżone porównanie rezultatów dla wszystkich zaimplementowanych metod klasycznych:  <br><br>
+</div>
 <img src="irrelevant/o.o_astronaut.png" width="92%" />
-<img src="irrelevant/all_interpolation_astronaut.png" width="92%" />
- Przetestowaliśmy je na siedmiu różnych obrazach dla:
-* współczynników skalowania:  ×2
+<div align="left">
+<br>Przetestowaliśmy wszystkie wymienione techniki dla: <br>
+<br><li> Współczynników skalowania:  ×2</li><br>
+</div>
 <img src="irrelevant/scaling2.png" width="92%" />
-* współczynników skalowania:  ×3
+<div align="left">
+<br><li> Współczynników skalowania:  ×3</li><br>
+</div>
 <img src="irrelevant/sacaling3.png" width="92%" />
- * współczynników skalowania: ×4
+<div align="left">
+<br><li>Współczynników skalowania:  ×4</li><br>
+</div>
 <img src="irrelevant/scaling4.png" width="92%" />
- * współczynników skalowania: ×8
+<div align="left">
+<br><li>Współczynników skalowania:  ×8</li><br>
+</div>
 <img src="irrelevant/scaling8.png" width="92%" />
-</p>
+</div>
 
 ## Wyniki pomiarów
 <p align="center">
@@ -51,12 +75,53 @@ W tej części projektu zaimplementowaliśmy cztery klasyczne metody interpolacj
 <img src="irrelevant/averageTime.png" width="45%" />
 <img src="irrelevant/final.png" width="90%" />
 </p>
+ <div align="left>
+  
+<br>1. PSNR
+<br>Na podstawie otrzymanych wyników zauważyliśmy, że wraz ze wzrostem współczynnika skalowania wartość PSNR maleje dla wszystkich metod. Jest to spowodowane większą utratą informacji podczas zmniejszania rozdzielczości obrazu.
+
+Najlepsze średnie wyniki otrzymaliśmy dla metody Lanczos, jednak różnice względem metody Bicubic były bardzo małe i nie przekraczały 0,1 dB. Najgorsze średnie wyniki uzyskaliśmy dla metody Nearest Neighbor.
+
+<br>2. SSIM
+<br>W przypadku SSIM również zauważyliśmy spadek wartości wraz ze wzrostem współczynnika skalowania.
+
+Najlepiej wypadły metody Bicubic oraz Lanczos, których wyniki były bardzo zbliżone. Na podstawie otrzymanych wyników możemy stwierdzić, że te dwie metody lepiej zachowują strukturę obrazu oryginalnego niż pozostałe badane metody.
+
+<br>3. EPI
+<br>Za pomocą parametru EPI sprawdziliśmy, jak poszczególne metody radzą sobie z odwzorowaniem krawędzi. Największe różnice pomiędzy metodami zauważyliśmy przy większych współczynnikach skalowania.
+
+Szczególnie słabo wypadła metoda Nearest Neighbor, dla której wartość EPI spadła z około 0,86 dla skali ×2 do około 0,23 dla skali ×8.
+
+Najlepsze wyniki ponownie uzyskaliśmy dla metod Bicubic i Lanczos.
+
+<br>4. Czas wykonania
+<br>Zmierzyliśmy również czas wykonania każdej metody interpolacji. Najszybsze okazały się metody Nearest Neighbor oraz Bilinear, natomiast najwięcej czasu potrzebowała metoda Lanczos.
+
+Dla skalowania ×4 otrzymaliśmy następujące średnie czasy:
+
+Metoda	Czas wykonania [ms]
+Nearest Neighbor	0,093
+Bilinear	0,114
+Bicubic	0,298
+Lanczos	0,480
+Zauważyliśmy, że metoda Lanczos potrzebuje około 61% więcej czasu niż Bicubic, mimo że różnica PSNR między nimi wynosi jedynie około 0,02 dB.
+
+Należy pamiętać, że uzyskane czasy zależą od sprzętu, rozdzielczości obrazów oraz zastosowanej implementacji algorytmów.
+</div>
 
 ## Podsumowanie
-W tej części projektu zaimplementowaliśmy cztery klasyczne metody interpolacji obrazów: 
-* Nearest Neighbor
-* Bilinear, Bicubic oraz Lanczos. Przetestowaliśmy je na siedmiu różnych obrazach dla współczynników skalowania ×2, ×3, ×4 oraz ×8.
+<div align="left">
+<br>Wpływ rodzaju obrazu
+<br>Wykorzystaliśmy zarówno standardowe obrazy testowe, jak i własne zdjęcia. Testy przeprowadziliśmy dla ponad 7 różnych obrazów testowych. Zauważyliśmy, że wyniki zależą również od rodzaju przetwarzanego obrazu. W przypadku obrazu zawierającego tekst oraz zdjęcia Hagia Sophia uzyskaliśmy znacznie niższe wartości PSNR niż w przypadku niektórych pozostałych obrazów.
 
+Może to wynikać z występowania dużej liczby drobnych szczegółów i kontrastowych krawędzi, które są trudniejsze do odtworzenia za pomocą klasycznych metod interpolacji.
+
+<br>Na podstawie wykonanych eksperymentów uważamy, że metoda Bicubic stanowi dobry kompromis pomiędzy jakością obrazu a czasem wykonania interpolacji.
+Metoda Lanczos daje nieznacznie lepsze wyniki PSNR, jednak kosztem dłuższego czasu przetwarzania.
+Zauważyliśmy również, że wraz ze wzrostem współczynnika skalowania żadna z badanych metod nie jest w stanie dokładnie odtworzyć wszystkich utraconych szczegółów obrazu.
+
+Otrzymane wyniki wykorzystamy w dalszej części projektu do porównania klasycznych metod interpolacji z metodami wykorzystującymi sieci neuronowe. Pozwoli nam to sprawdzić, czy zastosowanie uczenia głębokiego rzeczywiście poprawia jakość rekonstruowanych obrazów oraz czy uzyskana poprawa jest warta dodatkowego czasu przetwarzania.
+</div>
 ## Techniki Głębokiego Uczenia
 ## Wyniki pomiarów
 ## Podsumowanie
