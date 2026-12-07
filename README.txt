@@ -1,3 +1,14 @@
+# Technika obrazowa - Zwiększanie rozdzielczości obrazów
+>  Założenia projektu:
+Opracowanie funkcjonalności powiększania rozdzielczości obrazu korzystając z dostępnych narzędzi wykorzystujących tehcniki głęobkiego uczenia się
+
+## Źródła
+
+• https://pyimagesearch.com/2024/04/29/unlocking-image-clarity-a-comprehensiveguide-to-super-resolution-techniques/,
+• https://pyimagesearch.com/2024/06/03/sharpen-your-vision-super-resolution-ofcctv-images-using-hugging-face-diffusers/
+
+## Notatki
+
 Upscaling *docelowych* obrazów może trwać długo dlatego lepiej nie wrzucać więcej niż dwóch obrazu do folderu 'work_images', przynajmniej przy testowaniu.
 -nie powinien robić upscalingu, jeśli w folderze 'results_deep_thinking/upscaled_images' istnieje już taki obraz z wykorzystanym modelem z taką samą skalą ( tl;dr ma tą samą nazwę, co ten, który próbuje utworzyć)
 
