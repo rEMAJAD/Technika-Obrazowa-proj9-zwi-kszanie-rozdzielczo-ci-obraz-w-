@@ -6,9 +6,13 @@ Opracowanie funkcjonalności powiększania rozdzielczości obrazu korzystając z
 *[Technika Interpolacji](#Techniki Interpolacji)
 *[Techniki Głębokiego Uczenia](#Techniki Głębokiego Uczenia)
 
+## Techniki Interpolacji
+![image](images/astronaut.png)
+
 ## Źródła
 
 • https://pyimagesearch.com/2024/04/29/unlocking-image-clarity-a-comprehensiveguide-to-super-resolution-techniques/
+
 • https://pyimagesearch.com/2024/06/03/sharpen-your-vision-super-resolution-ofcctv-images-using-hugging-face-diffusers/
 
 ## Notatki
