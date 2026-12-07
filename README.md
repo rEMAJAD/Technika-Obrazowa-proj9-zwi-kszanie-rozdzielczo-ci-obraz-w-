@@ -8,8 +8,25 @@
 *[Techniki Głębokiego Uczenia](#Techniki Głębokiego Uczenia)
 
 ## Techniki Interpolacji
-![image](images/astronaut.png)
-*Obraz wejściowy* 
+<p align="center">
+<img src="irrelevant/high_astronaut_image.png" width="45%" />
+<img src="irrelevant/low_astronaut_image.png" width="45%" />
+<img src="irrelevant/low_astronaut_image.png" width="45%" />
+<img src="irrelevant/nearest_neighbor.png" width="45.9%" />
+<img src="irrelevant/low_astronaut_image.png" width="45%" />
+<img src="irrelevant/bilinear_interpolation.png" width="45.9%" />
+<img src="irrelevant/low_astronaut_image.png" width="45%" />
+<img src="irrelevant/bicubic_astronaut.png" width="45.9%" />
+<img src="irrelevant/low_astronaut_image.png" width="45%" />
+<img src="irrelevant/lanczos_astronaur.png" width="45.9%" />
+<img src="irrelevant/o.o_astronaut.png" width="92%" />
+<img src="irrelevant/all_interpolation_astronaut.png" width="92%" />
+<img src="irrelevant/o.o_astronaut.png" width="92%" />
+<img src="irrelevant/scaling2.png" width="92%" />
+<img src="irrelevant/sacaling3.png" width="92%" />
+<img src="irrelevant/scaling4.png" width="92%" />
+<img src="irrelevant/scaling8.png" width="92%" />
+</p>
 
 ## Źródła
 
