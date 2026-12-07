@@ -1,6 +1,7 @@
 # Technika obrazowa - Zwiększanie rozdzielczości obrazów
 >  Założenia projektu:
-Opracowanie funkcjonalności powiększania rozdzielczości obrazu korzystając z dostępnych narzędzi wykorzystujących techniki głęobkiego uczenia się
+> 1. Opracowanie funkcjonalności powiększania rozdzielczości obrazu korzystając z dostępnych narzędzi wykorzystujących techniki głęobkiego uczenia się
+> 2. Porównanie technik głębokiego uczenia z klasycznymi technikami interpolacji
 
 ## Spis treści
 *[Technika Interpolacji](#Techniki Interpolacji)
@@ -8,7 +9,7 @@ Opracowanie funkcjonalności powiększania rozdzielczości obrazu korzystając z
 
 ## Techniki Interpolacji
 ![image](images/astronaut.png)
-*Obraz wejściowy*
+*Obraz wejściowy* 
 
 ## Źródła
 
