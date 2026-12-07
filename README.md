@@ -4,8 +4,8 @@
 > 2. Porównanie zwiększania rozdzielczości obrazów dla technik głębokiego uczenia i technik klasycznych
 
 ## Spis treści
-* [Techniki Interpolacji](#Techniki_Interpolacji)
-  * [Wyniki pomiarów](#Wyniki_pomiarów)
+* [Techniki Interpolacji](#TechnikiInterpolacji)
+  * [Wyniki pomiarów](#Wynikipomiarów)
   * [Podsumowanie](#Podsumowanie)
 * [Techniki Głębokiego Uczenia](#Techniki_Głębokiego_Uczenia)
   * [Wyniki pomiarów](#Wyniki_pomiarów)
