@@ -150,10 +150,10 @@ Wymiary HR są przycinane wyłącznie na prawej i dolnej krawędzi do najbliższ
 
 <p align="center">
 
-<img src="irrelevant/EDSRAverageEPI.png" width="45%" />
-<img src="irrelevant/EDSRaveragePSNR.png" width="45%" />
-<img src="irrelevant/EDSRAverageSSIM.png" width="45%" />
-<img src="irrelevant/EDSRAverageTime.png" width="45%" />
+<img src="irrelevant/EDSRAverageEPI.png" width="35%" />
+<img src="irrelevant/EDSRaveragePSNR.png" width="35%" />
+<img src="irrelevant/EDSRAverageSSIM.png" width="35%" />
+<img src="irrelevant/EDSRAverageTime.png" width="35%" />
 <img src="irrelevant/EDSRfinal.png" width="90%" />
 </p>
 
