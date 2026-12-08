@@ -125,14 +125,44 @@ Zauważyliśmy również, że wraz ze wzrostem współczynnika skalowania żadna
 
 Otrzymane wyniki wykorzystamy w dalszej części projektu do porównania klasycznych metod interpolacji z metodami wykorzystującymi sieci neuronowe. Pozwoli nam to sprawdzić, czy zastosowanie uczenia głębokiego rzeczywiście poprawia jakość rekonstruowanych obrazów oraz czy uzyskana poprawa jest warta dodatkowego czasu przetwarzania.
 </div>
+
 ## Techniki Głębokiego Uczenia
---->hihi
+
+W tej części projektu do zwiększania rozdzielczości obrazu zastosowaliśmy splotową sieć neuronową EDSR (Enhanced Deep Super-Resolution).
+Ta sekcja zawiera testy wykonywane w ramach sprawozdania.
+
+Wymiary HR są przycinane wyłącznie na prawej i dolnej krawędzi do najbliższej wielokrotności skali, aby wymiary LR i wynik EDSR można było porównać piksel po pikselu.
+<div align="center">
+<div align="left">
+<br><li>EDSR dla współczynników skalowania x3:</li><br>
+<img src="irrelevant/low_astronaut_image.png" width="45%" />
+<img src="results_deep_learning/evaluation/astronaut_png_EDSR_x3_evaluation.png" width="45.9%" />
+<br><li>EDSR dla współczynników skalowania x4:</li><br>
+<img src="irrelevant/low_astronaut_image.png" width="45%" />
+<img src="results_deep_learning/evaluation/astronaut_png_EDSR_x4_evaluation.png" width="45.9%" />
+<br><li> zestawienie EDSR dla współczynników skalowania x3, x4:</li><br>
+<img src="irrelevant/EDSRx3EDSRx4.png" width="90%" />
+<img src="irrelevant/EDSRx4v2.png" width="90%" />
+</div>
+</div>
+
 ## Wyniki pomiarów
---->haha
+
+<p align="center">
+
+<img src="irrelevant/EDSRAverageEPI.png" width="45%" />
+<img src="irrelevant/EDSRaveragePSNR.png" width="45%" />
+<img src="irrelevant/EDSRAverageSSIM.png" width="45%" />
+<img src="irrelevant/EDSRAverageTime.png" width="45%" />
+<img src="irrelevant/EDSRfinal.png" width="90%" />
+</p>
+
 ## Podsumowanie
+
 --->hehe
 
-##Porównanie wykorzystywanych metod klasycznych i maszynowych
+## Porównanie wykorzystywanych metod klasycznych i maszynowych
+
 --->not hihi
 
 ## Źródła
