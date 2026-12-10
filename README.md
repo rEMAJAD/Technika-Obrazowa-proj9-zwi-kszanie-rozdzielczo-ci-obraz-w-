@@ -159,24 +159,48 @@ Wymiary HR są przycinane wyłącznie na prawej i dolnej krawędzi do najbliższ
 
 ## Podsumowanie
 
---->hehe
+Na podstawie otrzymanych wyników zauważyliśmy, że podobnie jak w przypadku metod klasycznych, wraz ze wzrostem współczynnika skalowania maleją wartości PSNR, SSIM oraz EPI.
+
+Dla skalowania ×3 otrzymaliśmy średnią wartość PSNR wynoszącą około 27,56 dB, natomiast dla skalowania ×4 około 26,09 dB. W przypadku SSIM wartość spadła z około 0,82 do 0,76, a w przypadku EPI z około 0,81 do 0,70.
+
+Zauważyliśmy również, że wyniki zależą od rodzaju przetwarzanego obrazu. Najniższe wartości PSNR ponownie uzyskaliśmy dla obrazu zawierającego tekst oraz zdjęcia Hagia Sophia. Pomimo zastosowania sieci neuronowej odtworzenie drobnych szczegółów obrazu nadal stanowi problem.
+
+Zmierzyliśmy również czas wykonania. Zauważyliśmy, że dla skalowania ×4 czas przetwarzania był krótszy niż dla skalowania ×3. Może to wynikać z mniejszej rozdzielczości obrazu wejściowego dla większego współczynnika skalowania.
 
 ## Porównanie wykorzystywanych metod klasycznych i maszynowych
 
---->not hihi
+W celu porównania metod klasycznych z metodą wykorzystującą uczenie głębokie zestawiliśmy otrzymane wyniki dla współczynników skalowania ×3 oraz ×4.
+
+Na podstawie otrzymanych wyników zauważyliśmy, że metoda EDSR uzyskała najlepsze średnie wartości PSNR, SSIM oraz EPI dla obu badanych współczynników skalowania.
+
+Dla skalowania ×3 różnica PSNR pomiędzy metodą EDSR a najlepszą pod tym względem metodą klasyczną Lanczos wynosiła około 0,75 dB, natomiast dla skalowania ×4 około 0,46 dB.
+
+W przypadku SSIM oraz EPI również otrzymaliśmy lepsze wyniki dla metody EDSR. Na podstawie tych wyników możemy stwierdzić, że zastosowanie sieci neuronowej pozwala lepiej odwzorować strukturę oraz krawędzie obrazu oryginalnego.
+
+Znacznie większe różnice zauważyliśmy w przypadku czasu wykonania. Metody klasyczne potrzebowały średnio ułamków milisekundy, natomiast metoda EDSR potrzebowała kilku sekund na przetworzenie obrazu. Należy jednak pamiętać, że uzyskane czasy zależą od sprzętu oraz sposobu przeprowadzenia pomiarów.
+
+Na podstawie wykonanych eksperymentów uważamy, że metoda Bicubic stanowi dobry kompromis pomiędzy jakością obrazu a czasem wykonania. W przypadku gdy bardziej zależy nam na jakości obrazu niż na czasie jego przetwarzania, lepszym rozwiązaniem może być zastosowanie metody EDSR.
+
+Zauważyliśmy również, że niezależnie od wykorzystanej metody wraz ze wzrostem współczynnika skalowania coraz trudniejsze jest odtworzenie utraconych szczegółów obrazu.
+
+## Uwagi dotyczące użytkowania aplikacji
+
+Obrazy, których rozdzielczość chcemy zwiększyć, należy umieścić w folderze `work_images/`. Ze względu na długi czas przetwarzania podczas testowania aplikacji zalecamy korzystanie z niewielkiej liczby obrazów.
+
+Powiększone obrazy zapisywane są w folderze `results_deep_learning/upscaled_images/`. Jeżeli obraz powiększony wcześniej za pomocą tego samego modelu i współczynnika skalowania znajduje się już w folderze, aplikacja pomija jego ponowne przetwarzanie.
+
+Obrazy wykorzystywane do pomiarów jakości znajdują się w folderze `images/`. Zbiór testowy można zmienić poprzez dodanie lub usunięcie plików z tego folderu.
+
+W notatniku możemy zmieniać następujące parametry:
+
+- `SCALE` – współczynnik skalowania obrazów docelowych,
+- `EVAL_SCALES` – współczynniki skalowania wykorzystywane podczas testów,
+- `MODEL_SCALES` – współczynniki skalowania pobieranych modeli EDSR.
+
+Ze względu na złożoność obliczeniową sieci neuronowej wykonanie wszystkich testów może trwać kilka minut lub dłużej, w zależności od wykorzystywanego sprzętu.
 
 ## Źródła
 
 • https://pyimagesearch.com/2024/04/29/unlocking-image-clarity-a-comprehensiveguide-to-super-resolution-techniques/
 
 • https://pyimagesearch.com/2024/06/03/sharpen-your-vision-super-resolution-ofcctv-images-using-hugging-face-diffusers/
-
-## Notatki
---->not hehe
-
-Upscaling *docelowych* obrazów może trwać długo dlatego lepiej nie wrzucać więcej niż dwóch obrazu do folderu 'work_images', przynajmniej przy testowaniu.
--nie powinien robić upscalingu, jeśli w folderze 'results_deep_thinking/upscaled_images' istnieje już taki obraz z wykorzystanym modelem z taką samą skalą ( tl;dr ma tą samą nazwę, co ten, który próbuje utworzyć)
-
-Żeby zmienić obrazy *testowane*, należy albo A) grzebać w kodzie lub B) wyrzucać/wrzucać je do folderu images (stamtąd je zaciąga)
-
-Testy w notatniku z upscalingiem mogą trwać długo, ponieważ nawet mimo zmniejszonej rozdziałki obrazów testowych, przydałoby się użyć dwóch różnych skali modelu (np. x3 i x4) żeby mieć więcej danych, a upscaling 7 obrazów po 2 razy trwa długo (parę minut), w notatniku da się modyfikować użyte modele, zmieniając zmienne EVAL_SCALES, oraz MODEL_SCALES, oraz skalowanie obrazu *docelowego* zmienną SCALE.
